@@ -173,18 +173,6 @@ Exploring large language models and AI-powered applications.
 
 ---
 
-<!-- ===================== PROJECTS ===================== -->
-
-## 🚀 Featured Projects
-
-<div align="center">
-
-<a href="https://github.com/vaishnavicheruku01">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=vaishnavicheruku01&repo=YOUR_PROJECT_REPOSITORY&theme=tokyonight&hide_border=true" />
-</a>
-
-</div>
-
 ### 📊 Data Analytics Projects
 
 - Data cleaning and preprocessing
